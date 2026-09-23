@@ -1,5 +1,7 @@
 # Installing with sampctl (open.mp)
 
+**English** · [Português (Brasil)](https://github.com/xbruno1000x/omp-drip/wiki/Instalacao-com-sampctl-pt-BR) · [English home](https://github.com/xbruno1000x/omp-drip/wiki/Home-English)
+
 The package supports Windows x86 open.mp servers. Use sampctl 1.14.1 or newer
 and set `"preset": "openmp"` in your gamemode's `pawn.json`.
 
@@ -78,4 +80,4 @@ sampctl build
 This compiles `tests/pawn-api.pwn` into `build/pawn-api.amx`, checking the public
 API with the open.mp compiler and includes. It is a compile check, not the
 playable CJ demo. The playable examples and their catalog setup remain in
-[the CJ demo guide](https://github.com/xbruno1000x/omp-drip/blob/main/examples/README.md).
+[the CJ demo guide](https://github.com/xbruno1000x/omp-drip/blob/main/examples/README.en.md).

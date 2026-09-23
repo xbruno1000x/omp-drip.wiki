@@ -1,5 +1,7 @@
 # Pawn API
 
+**English** · [Português (Brasil)](https://github.com/xbruno1000x/omp-drip/wiki/API-Pawn-pt-BR) · [English home](https://github.com/xbruno1000x/omp-drip/wiki/Home-English)
+
 Include `omp-drip.inc` in the gamemode. All authoritative outfit state belongs
 to the server; the ASI only renders states accepted from the component.
 

@@ -1,5 +1,7 @@
 # Adapting omp-drip to a custom player.img
 
+**English** · [Português (Brasil)](https://github.com/xbruno1000x/omp-drip/wiki/Player-img-personalizado-pt-BR) · [English home](https://github.com/xbruno1000x/omp-drip/wiki/Home-English)
+
 The catalog generator combines `shopping.dat` records with assets that actually
 exist in `player.img`. Generation stops when a referenced `.txd` or `.dff` is
 missing, preventing a broken package from reaching players.

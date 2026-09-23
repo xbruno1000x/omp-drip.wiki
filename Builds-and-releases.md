@@ -1,5 +1,7 @@
 # GitHub Actions builds and releases
 
+**English** · [Português (Brasil)](https://github.com/xbruno1000x/omp-drip/wiki/Builds-e-releases-pt-BR) · [English home](https://github.com/xbruno1000x/omp-drip/wiki/Home-English)
+
 The workflows follow the manual **Create Release** pattern used by omp-cef.
 Only Windows x86 is currently supported by omp-drip.
 
